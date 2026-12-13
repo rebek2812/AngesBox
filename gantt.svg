@@ -56,7 +56,7 @@
 <text x="527.50" y="361.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">26.01 - 26.02</text>
 <rect x="799.15" y="343.50" width="110.95" height="22.00" rx="3" fill="#007B75"/>
 <text x="43.00" y="424.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">5</text>
-<text x="77.00" y="424.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Карточки и проверка исправлений</text>
+<text x="77.00" y="424.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Проверка сайта и отчёт</text>
 <text x="527.50" y="424.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">27.02 - 19.03</text>
 <rect x="910.10" y="406.50" width="72.81" height="22.00" rx="3" fill="#007B75"/>
 <text x="43.00" y="487.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">6</text>
@@ -64,7 +64,7 @@
 <text x="527.50" y="487.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">20.03 - 26.03</text>
 <rect x="982.91" y="469.50" width="24.27" height="22.00" rx="3" fill="#007B75"/>
 <text x="43.00" y="550.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">7</text>
-<text x="77.00" y="538.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">История, фильтры, экспорт</text>
+<text x="77.00" y="538.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Сравнение проверок, уведомления</text>
 <text x="77.00" y="562.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">и второй показ кода</text>
 <text x="527.50" y="550.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">27.03 - 16.04</text>
 <rect x="1007.18" y="532.50" width="72.81" height="22.00" rx="3" fill="#007B75"/>
