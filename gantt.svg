@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="788" viewBox="0 0 1260 788" role="img" aria-labelledby="title desc">
+<title id="title">План работы над AngesBox</title>
+<desc id="desc">Диаграмма Ганта с 13 декабря 2026 года по 31 мая 2027 года. Сроки этапов указаны включительно.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.00" y="0.00" width="1260.00" height="788.00" rx="0" fill="#FFFFFF"/>
+<text x="24.00" y="53.00" font-size="34" font-weight="700" fill="#132C42" text-anchor="start">План работы над AngesBox</text>
+<text x="1236.00" y="51.00" font-size="22" font-weight="400" fill="#25445C" text-anchor="end">Декабрь 2026 — май 2027</text>
+<rect x="24.00" y="81.00" width="1212.00" height="53.00" rx="0" fill="#E7F0F5"/>
+<rect x="24.00" y="197.00" width="1212.00" height="63.00" rx="0" fill="#F6F9FB"/>
+<rect x="24.00" y="323.00" width="1212.00" height="63.00" rx="0" fill="#F6F9FB"/>
+<rect x="24.00" y="449.00" width="1212.00" height="63.00" rx="0" fill="#F6F9FB"/>
+<rect x="24.00" y="575.00" width="1212.00" height="63.00" rx="0" fill="#F6F9FB"/>
+<rect x="24.00" y="701.00" width="1212.00" height="63.00" rx="0" fill="#F6F9FB"/>
+<rect x="24.00" y="134.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="197.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="260.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="323.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="386.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="449.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="512.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="575.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="638.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="701.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="24.00" y="764.00" width="1212.00" height="1.00" rx="0" fill="#D7E1E9"/>
+<rect x="449.50" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="604.50" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="711.98" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="819.46" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="916.53" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="1024.01" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="1128.02" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<rect x="1235.50" y="81.00" width="1.00" height="683.00" rx="0" fill="#D7E1E9"/>
+<text x="43.00" y="115.00" font-size="19" font-weight="700" fill="#25445C" text-anchor="middle">№</text>
+<text x="77.00" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="start">Этап</text>
+<text x="527.50" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Сроки</text>
+<text x="658.74" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Дек</text>
+<text x="766.22" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Янв</text>
+<text x="868.49" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Фев</text>
+<text x="970.77" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Мар</text>
+<text x="1076.52" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Апр</text>
+<text x="1182.26" y="115.00" font-size="20" font-weight="700" fill="#25445C" text-anchor="middle">Май</text>
+<text x="43.00" y="172.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">1</text>
+<text x="77.00" y="172.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Доработка первой заявки</text>
+<text x="527.50" y="172.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">13.12 – 14.12</text>
+<rect x="646.60" y="154.50" width="6.93" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="235.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">2</text>
+<text x="77.00" y="235.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Проверка идеи и сценарии</text>
+<text x="527.50" y="235.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">15.12 – 28.12</text>
+<rect x="653.54" y="217.50" width="48.54" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="298.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">3</text>
+<text x="77.00" y="298.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Отчёт о ходе работы и макеты</text>
+<text x="527.50" y="298.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">29.12 – 25.01</text>
+<rect x="702.08" y="280.50" width="97.08" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="361.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">4</text>
+<text x="77.00" y="361.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Модель данных и первый показ кода</text>
+<text x="527.50" y="361.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">26.01 – 26.02</text>
+<rect x="799.15" y="343.50" width="110.95" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="424.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">5</text>
+<text x="77.00" y="424.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Карточки и проверка исправлений</text>
+<text x="527.50" y="424.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">27.02 – 19.03</text>
+<rect x="910.10" y="406.50" width="72.81" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="487.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">6</text>
+<text x="77.00" y="487.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Окончательная заявка</text>
+<text x="527.50" y="487.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">20.03 – 26.03</text>
+<rect x="982.91" y="469.50" width="24.27" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="550.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">7</text>
+<text x="77.00" y="538.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">История, фильтры, экспорт</text>
+<text x="77.00" y="562.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">и второй показ кода</text>
+<text x="527.50" y="550.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">27.03 – 16.04</text>
+<rect x="1007.18" y="532.50" width="72.81" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="613.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">8</text>
+<text x="77.00" y="613.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Испытания и запуск</text>
+<text x="527.50" y="613.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">17.04 – 05.05</text>
+<rect x="1079.98" y="595.50" width="65.87" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="676.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">9</text>
+<text x="77.00" y="676.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Загрузка материалов</text>
+<text x="527.50" y="676.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">06.05 – 12.05</text>
+<rect x="1145.86" y="658.50" width="24.27" height="22.00" rx="3" fill="#007B75"/>
+<text x="43.00" y="739.50" font-size="19" font-weight="400" fill="#506982" text-anchor="middle">10</text>
+<text x="77.00" y="739.50" font-size="20" font-weight="400" fill="#132C42" text-anchor="start">Подготовка к защите и защита</text>
+<text x="527.50" y="739.50" font-size="20" font-weight="400" fill="#25445C" text-anchor="middle">13.05 – 31.05</text>
+<rect x="1170.13" y="721.50" width="65.87" height="22.00" rx="3" fill="#007B75"/>
+</g>
+</svg>
